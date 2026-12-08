@@ -1,0 +1,12 @@
+{
+  "name": "OSINT Navigator",
+  "description": "Tactical field reconnaissance, GPS compass navigation, Google Street View, and AI-powered Last 5 Meters visual landmark verification.",
+  "requestFramePermissions": [
+    "camera",
+    "geolocation"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
+
